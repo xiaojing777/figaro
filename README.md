@@ -43,7 +43,7 @@ npx skills add xiaojing777/figaro
 
 Or clone the repository into the skills folder of your agent, such as `~/.claude/skills/figaro`.
 
-You need Python 3.10 or newer, `pip install -r requirements.txt`, and LaTeX. Illustrator is optional.
+You need Python 3.10 or newer, `pip install -r requirements.txt`, and LaTeX. Illustrator is optional. Tested on macOS and Linux.
 
 ## Use
 
