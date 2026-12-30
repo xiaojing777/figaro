@@ -1,0 +1,42 @@
+% Tables that match the figures. \input{tables} in the preamble of the paper.
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{pifont}
+
+% the colors of scripts/figaro.py
+\definecolor{tablegood}{HTML}{1B8A6B}
+\definecolor{tablebad}{HTML}{C2443A}
+\definecolor{tableours}{HTML}{EDF3FA}
+\definecolor{tablegroup}{HTML}{F1F3F5}
+\definecolor{tableoff}{HTML}{CBD0D6}
+
+% \yes and \no: one green check and one red cross for the whole paper
+\providecommand{\yes}{\textcolor{tablegood}{\ding{51}}}
+\providecommand{\no}{\textcolor{tablebad}{\ding{55}}}
+
+% \fitline{7}{\begin{tabular}{lcccccc} ... \end{tabular}}
+% The gaps between the 7 columns grow until the table is as wide as the line, like the figures. It is done twice,
+% because a heading that is wider than its columns takes up part of the first step. The column list has no @{}.
+\newlength{\tablenatural}
+\newcommand{\fitgaps}[2]{\settowidth{\tablenatural}{#2\unskip}%
+  \setlength{\tabcolsep}{\dimexpr\tabcolsep+(\linewidth-\tablenatural)/\numexpr2*#1\relax\relax}}
+\newcommand{\fitline}[2]{\begingroup\fitgaps{#1}{#2}\fitgaps{#1}{#2}#2\endgroup}
+
+% \grouprow{7}{Name} \\
+% A shaded row over all 7 columns that names the rows below it. It brings the thin rule above it, so no \midrule.
+\newcommand{\grouprow}[2]{\specialrule{\lightrulewidth}{\aboverulesep}{0pt}\rowcolor{tablegroup}%
+  \multicolumn{#1}{l}{\rule{0pt}{1.07\normalbaselineskip}#2}}
+
+% \oursrow: put it at the start of the row of your method
+\newcommand{\oursrow}{\rowcolor{tableours}}
+
+% \strip{2}{15}{2/15}: fifteen small bars, two of them red, and the count. The count sits in a box as wide as the
+% longest one (\stripcount), so the bars of all rows stand in line and the column can be centered.
+\newcommand{\stripcount}{00/00}
+\newcount\stripn
+\newlength{\stripwidth}
+\newcommand{\strip}[3]{\begingroup\settowidth{\stripwidth}{\stripcount}\stripn=0
+  \loop\ifnum\stripn<#2\relax\advance\stripn by 1
+    \ifnum\stripn>#1\relax\color{tableoff}\else\color{tablebad}\fi\rule[-0.4pt]{1.7pt}{5.8pt}\kern0.9pt\repeat
+  \normalcolor\kern3pt\makebox[\stripwidth][l]{#3}\endgroup}

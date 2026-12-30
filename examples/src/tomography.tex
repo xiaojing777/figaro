@@ -1,0 +1,47 @@
+\RequirePackage{fix-cm}
+\documentclass{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\pdfinfoomitdate=1 \pdfsuppressptexinfo=-1 \fi
+\DeclareMathSizes{7.5}{7.5}{5.47}{4.88}
+\usepackage[paperwidth=486bp,paperheight=172bp,margin=0bp]{geometry}
+\usepackage{graphicx,xcolor}
+\usepackage{times,amsmath,amssymb}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\topskip}{0pt}\setlength{\unitlength}{1bp}
+\newlength{\capital}\newlength{\tall}
+\begin{document}\fontsize{7.5}{8.77}\selectfont
+\makeatletter\def\cmr{cmr}\ifx\f@family\cmr\def\minus{$-$}\else\def\minus{\textminus}\fi\makeatother
+\settoheight{\capital}{H}%
+\begin{picture}(486,172)
+\put(0,0){\includegraphics[width=486bp,height=172bp]{tomography_art.pdf}}
+\put(0.000,165.050){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{0pt}[0pt][0pt]{\textbf{(a)}~One slice from 16 views}}}
+\put(186.000,87.000){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{0pt}[0pt][0pt]{16 views}}}
+\put(34.000,3.000){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{0pt}[0pt][0pt]{Back projection}}}
+\put(110.000,3.000){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{0pt}[0pt][0pt]{Least squares}}}
+\put(186.000,3.000){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{0pt}[0pt][0pt]{Total variation}}}
+\put(240.000,165.050){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{0pt}[0pt][0pt]{\textbf{(b)}~Error by number of views}}}
+\put(396.000,165.050){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{0pt}[0pt][0pt]{\textbf{(c)}~Error by tissue}}}
+\put(267.636,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{8}}}
+\put(299.296,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{16}}}
+\put(330.956,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{32}}}
+\put(362.616,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{64}}}
+\put(260.550,26.261){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{10}}}
+\put(260.550,63.341){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{20}}}
+\put(260.550,112.358){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{50}}}
+\put(260.550,149.438){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{100}}}
+\put(323.538,8.250){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{Views}}}
+\put(240.300,88.062){\color[HTML]{1A1A1A}\rotatebox{90}{\settoheight{\tall}{Error (\%)}\ifdim\tall<\capital\tall=\capital\fi\makebox[0pt][c]{\raisebox{-\tall}[0pt][0pt]{Error (\%)}}}}
+\put(304.296,121.420){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{-.5\capital}[0pt][0pt]{Back projection}}}
+\put(269.636,86.395){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{-.5\capital}[0pt][0pt]{Least squares}}}
+\put(269.636,30.014){\color[HTML]{1A1A1A}\makebox[0pt][l]{\raisebox{-.5\capital}[0pt][0pt]{Total variation}}}
+\put(286.156,54.952){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-.5\capital}[0pt][0pt]{12}}}
+\put(349.476,54.952){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-.5\capital}[0pt][0pt]{48}}}
+\put(421.830,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{0}}}
+\put(449.906,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{40}}}
+\put(477.981,17.100){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{80}}}
+\put(418.305,142.013){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{Bone}}}
+\put(418.305,115.038){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{Heart}}}
+\put(418.305,88.063){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{Lung}}}
+\put(418.305,61.087){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{Nodule}}}
+\put(418.305,34.113){\color[HTML]{1A1A1A}\makebox[0pt][r]{\raisebox{-.5\capital}[0pt][0pt]{Muscle}}}
+\put(453.415,8.250){\color[HTML]{1A1A1A}\makebox[0pt][c]{\raisebox{-\capital}[0pt][0pt]{Error (\%)}}}
+\end{picture}
+\end{document}

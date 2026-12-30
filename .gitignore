@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.ai
+
+# written by the scripts of the comparison
+examples/comparison/*/*/src/
+examples/comparison/*/*/with.pdf
+examples/comparison/*/*/figure*.p*
+
+# the Allen atlas and what is computed from it, see the CREDITS.md next to it
+examples/comparison/cells/opus/allen_mouse_100um_v1.2*
+examples/comparison/cells/opus/brain.png
+examples/comparison/cells/opus/sections.npz
+examples/comparison/cells/sonnet/annotation_100.nrrd
+examples/comparison/cells/sonnet/atlas.npz
+examples/comparison/cells/sonnet/icons/brain.png
